@@ -1,0 +1,13 @@
+pro_qxgzt\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c
+pro_qxgzt\heap_4.o: D:\Keil5\stm32\core\ARM\ARMCC\Bin\..\include\stdlib.h
+pro_qxgzt\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+pro_qxgzt\heap_4.o: D:\Keil5\stm32\core\ARM\ARMCC\Bin\..\include\stddef.h
+pro_qxgzt\heap_4.o: D:\Keil5\stm32\core\ARM\ARMCC\Bin\..\include\stdint.h
+pro_qxgzt\heap_4.o: ../Core/Inc/FreeRTOSConfig.h
+pro_qxgzt\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+pro_qxgzt\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+pro_qxgzt\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+pro_qxgzt\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+pro_qxgzt\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+pro_qxgzt\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+pro_qxgzt\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
